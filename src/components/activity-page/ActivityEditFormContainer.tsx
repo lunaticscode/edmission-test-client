@@ -130,6 +130,10 @@ const ActivityEditFormContainer = forwardRef<
     ]
   );
 
+  useEffect(() => {
+    console.log({ impactScore });
+  }, [impactScore]);
+
   const handleChangeFormValues = (
     key: ActivityFormKeys,
     value: string | number | boolean
